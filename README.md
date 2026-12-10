@@ -30,4 +30,4 @@
 Ready to upgrade your spot trading risk management? Get the latest version of the application and start your trial today.
 
 👉 **[Download the Latest Release](../../releases)**
-                                                                                
+                                                                                 
